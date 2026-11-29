@@ -57,12 +57,14 @@ Publish by merging to `main`; GitHub shows the new profile straight away.
 
 ## Code Review Rules
 
-For reviewers, Codex included. Flag as P1:
+<!-- house:review v1 begin. Copied from FieldmouseWorks/burrow house/review.md, verbatim. Change it there, not here: burrow's house sync rewrites everything between these markers. -->
+For reviewers, the review bot included. Flag as P1:
 
 - a change that makes a check pass without fixing the thing it checks
 - tests or checks weakened, skipped or deleted to get green
 - secrets, tokens or personal data in the diff or the logs it adds
 - behavior changed beyond what the PR says it does
+<!-- house:review end -->
 - a broken profile: a link or `#fragment` that no longer resolves, such as a
   heading renamed while the navigation line still points at it
 - a claim about a project (status, features, license, what's been tested) its
