@@ -42,20 +42,27 @@ It also keeps the machine current unattended (flake inputs and agent tooling bui
 **Stage:** in daily use on one machine; options may still move. VM tests boot the sandboxes under nested KVM. MIT. See the [README](https://github.com/FieldmouseWorks/burrow#readme).
 
 ### [Conary](https://github.com/FieldmouseWorks/Conary)
-**A ledger for the code agents write · Rust**
+**The ledger and landing engine for code that agents write · Rust**
 
-Conary keeps the record of code that agents write, on top of git and GitHub: every pull request on the machine with its intent, who made it down to the agent session, its revisions, the checks and reviews that proved it, and where it landed. `cn why FILE:LINE` names the change that brought a line onto trunk, from the ledger or from git notes in any clone, and agents query the same ledger through an MCP server. The log is anchored at a ref on GitHub, so one that loses history is refused.
+Conary keeps the record of code that agents write, on top of git and GitHub: every pull request on the machine with its intent, who made it down to the agent session, its revisions, the checks and reviews that proved it, and where it landed. `cn why FILE:LINE` names the change that brought a line onto trunk, from the ledger or from git notes in any clone, and `conary-mcp` offers the same ledger to agents as MCP tools. The log is anchored at a ref on GitHub, so one that loses history is refused.
 
-**Stage:** early development. Recording, `why` and undo work today: undo reverts a landed change by its PR, a session's changes or everything since a time, always as a new change. Conary also decides each change's class (`cn class` / `cn policy`), runs the merge train (testing ready changes together in one gate run), and shadows landing decisions alongside burrow's steward as it takes over the steward's jobs one at a time. MIT. See the [README](https://github.com/FieldmouseWorks/Conary#readme) and [roadmap](https://github.com/FieldmouseWorks/Conary/blob/main/docs/DESIGN.md#12-roadmap).
+**Stage:** early development. `conaryd` records every PR, decides each change's class (`cn class` / `cn policy`), asks for reviews, runs proofs and the merge train (testing ready changes together in one gate run), lands what the evidence allows, and opens undos (by PR, by agent session, or since a point in time, always as a new change). Also runs standalone on standard Linux without Nix via `conary-plugin v5`, with `cn flow pause`/`resume` to halt and resume landings. MIT. See the [README](https://github.com/FieldmouseWorks/Conary#readme) and [Canon](https://github.com/FieldmouseWorks/burrow/blob/main/docs/CANON.md).
 
 ### [PSIV](https://github.com/TusanHomichi/PSIV)
 **Native game reconstruction · Rust / Godot / Python**
 
 A native reimplementation of *Phantasy Star IV*, built to be easy to mod. Rust reproduces the game rules frame by frame, and Godot handles presentation and input. No emulator runs while you play. Development verifies native behavior against the original cartridge.
 
-An automated playthrough runs from New Game to the ending in 84 chapters, and the native game replays all 84 with every chapter save matching byte for byte. Every player technique and skill, and all 83 distinct regular enemy abilities through the final boss, are implemented from the cartridge's code. There's a [modding guide](https://github.com/TusanHomichi/PSIV/blob/main/docs/MODDING.md).
+An automated playthrough runs from New Game to the ending in 84 chapters, and the native game replays all 84 with every chapter save matching byte for byte. Every player technique and skill, and all 83 distinct regular enemy abilities through the final boss, are implemented from the cartridge's code. Supports shareable mod folders and `psiv-pack mod` ([modding guide](https://github.com/TusanHomichi/PSIV/blob/main/docs/MODDING.md)).
 
-**Stage:** [v1.0.2](https://github.com/TusanHomichi/PSIV/releases/latest), playable start-to-finish on Linux, Steam Deck, Windows, and macOS. Requires a user-supplied ROM; no ROM or extracted game assets are distributed. See the [README](https://github.com/TusanHomichi/PSIV#readme).
+**Stage:** [v1.1.1](https://github.com/TusanHomichi/PSIV/releases/latest), playable start-to-finish on Linux, Steam Deck, Windows, and macOS. Requires a user-supplied ROM; no ROM or extracted game assets are distributed. See the [README](https://github.com/TusanHomichi/PSIV#readme).
+
+### [Pendulum](https://github.com/TusanHomichi/pendulum)
+**Native game reconstruction · Rust / Bevy**
+
+An unofficial clean-room Rust + Bevy engine reimplementation for *Chrono Trigger* (US SNES v1.0), built to be modded top to bottom. A pure-Rust importer (`pendulum-import`) verifies and extracts a locally supplied ROM into open, layered content packs, with core simulation behavior cross-checked in CI via synthetic ROM fixtures against a dev-only 65c816 oracle. Ships an original MIT `sandbox` demo pack so the engine runs out of the box.
+
+**Stage:** [v0.2.0](https://github.com/TusanHomichi/pendulum/releases/latest), native builds for Linux, macOS, and Windows. Requires a user-supplied US SNES v1.0 ROM; no ROM or extracted game assets are distributed. MIT; unaffiliated with Square Enix. See the [README](https://github.com/TusanHomichi/pendulum#readme).
 
 ## Other projects
 
