@@ -1,0 +1,91 @@
+{
+  "conary": "note v1",
+  "change": "137xkpbp4hx8cwfjk67vv1vbsh",
+  "repo": {
+    "owner": "TusanHomichi",
+    "name": "TusanHomichi"
+  },
+  "pr": 242,
+  "url": "https://github.com/TusanHomichi/TusanHomichi/pull/242",
+  "summary": "ci, docs: align burrow pins, docs lanes and review rules",
+  "task": null,
+  "author": {
+    "kind": "person",
+    "login": "TusanHomichi",
+    "id": 41281403,
+    "session": null
+  },
+  "landing": {
+    "revision": "7096e582f064279cab622fbbece413bb1e9be574ec907b582eaf1626121d7d25",
+    "before": "6d8bab15620857f1db4a85ad97d15f1066d6032e",
+    "after": "6f47edad3cb7807e19235c286eb2d9bb850996d9",
+    "by": {
+      "kind": "merge",
+      "login": "TusanHomichi",
+      "id": 41281403
+    },
+    "at": 1797566890000
+  },
+  "evidence": [
+    {
+      "kind": "ci",
+      "check": "check / check",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221145396/job/154890420185"
+    },
+    {
+      "kind": "ci",
+      "check": "check / leg 1 of 1",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221145396/job/154889824855"
+    },
+    {
+      "kind": "ci",
+      "check": "check / plan",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221145396/job/154888815027"
+    },
+    {
+      "kind": "ci",
+      "check": "check / lane into main",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221145396/job/154888748618"
+    },
+    {
+      "kind": "ci",
+      "check": "check / commits",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221145396/job/154888748330"
+    },
+    {
+      "kind": "ci",
+      "check": "house",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221144882/job/154888746288"
+    },
+    {
+      "kind": "ci",
+      "check": "house/title (#242)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221144882"
+    },
+    {
+      "kind": "ci",
+      "check": "house/file-size (#242)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221144882"
+    },
+    {
+      "kind": "ci",
+      "check": "house/branch (#242)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221144882"
+    },
+    {
+      "kind": "ci",
+      "check": "house/mention (#242)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50221144882"
+    }
+  ]
+}
