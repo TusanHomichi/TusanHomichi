@@ -1,0 +1,67 @@
+{
+  "conary": "note v1",
+  "change": "5h9np077kw6hn6g2vxmq3qgaz9",
+  "repo": {
+    "owner": "TusanHomichi",
+    "name": "TusanHomichi"
+  },
+  "pr": 245,
+  "url": "https://github.com/TusanHomichi/TusanHomichi/pull/245",
+  "summary": "ci: replace Nix and burrow flake-check workflows with native CI",
+  "task": null,
+  "author": {
+    "kind": "person",
+    "login": "TusanHomichi",
+    "id": 41281403,
+    "session": null
+  },
+  "landing": {
+    "revision": "cacc54de5da80d7634a7c1a10f07c2d4c4c2b2e3a928a3f9c8a2fb1be8d201b4",
+    "before": "4fda6bf57dd0de2caad952d3bde14af52f223b61",
+    "after": "739f69675d241196d8ebaada135c3781ce7348a6",
+    "by": {
+      "kind": "merge",
+      "login": "TusanHomichi",
+      "id": 41281403
+    },
+    "at": 1797627129000
+  },
+  "evidence": [
+    {
+      "kind": "ci",
+      "check": "house",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50385799858/job/155450430780"
+    },
+    {
+      "kind": "ci",
+      "check": "check",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50385800003/job/155450429772"
+    },
+    {
+      "kind": "ci",
+      "check": "house/title (#245)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50385799858"
+    },
+    {
+      "kind": "ci",
+      "check": "house/file-size (#245)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50385799858"
+    },
+    {
+      "kind": "ci",
+      "check": "house/branch (#245)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50385799858"
+    },
+    {
+      "kind": "ci",
+      "check": "house/mention (#245)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50385799858"
+    }
+  ]
+}
