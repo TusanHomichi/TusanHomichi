@@ -1,0 +1,67 @@
+{
+  "conary": "note v1",
+  "change": "1jknt6be9a6b3ganaf3g209sbe",
+  "repo": {
+    "owner": "TusanHomichi",
+    "name": "TusanHomichi"
+  },
+  "pr": 246,
+  "url": "https://github.com/TusanHomichi/TusanHomichi/pull/246",
+  "summary": "docs: align agents doc with native ci and bump house pin",
+  "task": null,
+  "author": {
+    "kind": "person",
+    "login": "TusanHomichi",
+    "id": 41281403,
+    "session": null
+  },
+  "landing": {
+    "revision": "a9b90201cbe7a196c27a050db76a20dd33cbb182c5d70dd18449561dc482a8a1",
+    "before": "739f69675d241196d8ebaada135c3781ce7348a6",
+    "after": "c4a667d75b43edc758c4ce298dd4e7232e6e1676",
+    "by": {
+      "kind": "merge",
+      "login": "TusanHomichi",
+      "id": 41281403
+    },
+    "at": 1797636794000
+  },
+  "evidence": [
+    {
+      "kind": "ci",
+      "check": "house",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50410977907/job/155537043822"
+    },
+    {
+      "kind": "ci",
+      "check": "check",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50410977896/job/155537043663"
+    },
+    {
+      "kind": "ci",
+      "check": "house/title (#246)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50410977907"
+    },
+    {
+      "kind": "ci",
+      "check": "house/file-size (#246)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50410977907"
+    },
+    {
+      "kind": "ci",
+      "check": "house/branch (#246)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50410977907"
+    },
+    {
+      "kind": "ci",
+      "check": "house/mention (#246)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50410977907"
+    }
+  ]
+}
