@@ -36,10 +36,9 @@ Use `area: plain sentence` (lowercase after the colon, no trailing period, no `f
 
 ## Build and test
 
-There's nothing to build. `nix flake check` is the gate, the same locally and
-in CI: lychee, offline, over every Markdown file, so every local link and
-`#fragment` must be found. External links aren't checked. `nix develop` has
-lychee.
+There's nothing to build. CI (`.github/workflows/ci.yml`) runs `lychee --offline`
+over every Markdown file, so every local link and `#fragment` must be found.
+External links aren't checked.
 
 Publish by merging to `main`; GitHub shows the new profile straight away.
 
