@@ -19,17 +19,17 @@ Code review, approvals, and release freezes assume writing a change is slow and 
 
 - **`why` from anywhere:** `cn why FILE:LINE` names the change, task, session, and evidence behind any line, from the ledger or from `refs/notes/conary` git notes in any fresh clone.
 - **Reversible by default:** `cn undo` reverts one PR, every change an agent session landed across repositories, or everything since a point in time—always as a new change.
-- **Anchored & agent-legible:** The op log is anchored at a ref on GitHub so a log that loses history is refused (`cn verify`). `conaryd` serves the ledger read-only over a Unix socket, `conary-mcp` exposes it to agents as MCP tools, and `gate-reuse` serves verified CI check lookups.
+- **Anchored & agent-legible:** The op log is anchored at a ref on GitHub so a log that loses history is refused (`cn verify`). `conaryd` serves the ledger read-only over a Unix socket and `conary-mcp` exposes it to agents as MCP tools.
 
-**Stage:** active development. Recording, `cn why`, `cn search`, `cn class`, `cn policy`, `cn undo`, `cn attest`, `conaryd`, `conary-mcp`, `gate-reuse`, and standalone Linux setup work today. MIT. See the [README](https://github.com/FieldmouseWorks/Conary#readme) and [Canon](https://github.com/FieldmouseWorks/burrow/blob/main/docs/CANON.md).
+**Stage:** active development. Recording, `cn why`, `cn search`, `cn class`, `cn policy`, `cn undo`, `cn attest`, `conaryd`, `conary-mcp`, and standalone Linux setup work today. MIT. See the [README](https://github.com/FieldmouseWorks/Conary#readme) and [Canon](https://github.com/FieldmouseWorks/burrow/blob/main/docs/CANON.md).
 
 ### [burrow](https://github.com/FieldmouseWorks/burrow)
-**NixOS modules and shared tooling for an undoable dev host · Nix / Rust**
+**Reusable NixOS modules for an undoable agent host · Nix / Rust**
 
-Reusable NixOS modules pairing an interactive developer host with a layered safety net and shared CI infrastructure, so coding agents can work without constant permission prompts because mistakes are cheap to undo:
+Reusable NixOS modules turning a Linux host into the agent's hands while keeping layered recovery and human takeover rails, so coding agents can work without constant permission prompts because mistakes are cheap to undo:
 
-- **Reversibility & health:** ZFS `@pre-*` snapshot delegation and pruning (`burrow.undo`), a dead man's switch (`HOST-switch` / `HOST-confirm`) that reverts unconfirmed system changes, GRUB kernel trial boot (`HOST-boot`), encrypted off-site ZFS-snapshot backups via restic + rclone with daily verification and restore drills, hardware watchdog and `systemd-oomd`, and external Healthchecks.io pings.
-- **Shared build & GitHub infrastructure:** An OIDC-attested Nix binary cache (`burrow.builds`), per-App GitHub installation-token broker over Unix sockets (`burrow.github`), socket-activated webhook receiver (`burrow.events`), chrooted per-user `sccache`, CPU/memory admission control (`heavy` slots and `burrow-eval-reserve`), on-demand signed-in Chromium via Playwright MCP and noVNC, and Conary ledger integration (`burrow.ledger`).
+- **Reversibility & health:** ZFS `@pre-*` snapshot delegation and pruning (`burrow.undo`), a dead man's switch (`HOST-switch` / `HOST-confirm`) that reverts unconfirmed system changes, GRUB kernel trial boot (`HOST-boot`), encrypted off-site ZFS-snapshot backups via restic + rclone with daily verification and restore drills, hardware watchdog and `systemd-oomd`, Hetzner out-of-band recovery (`burrow.robot`), and external Healthchecks.io pings.
+- **Agent hands with human takeover:** Per-App GitHub installation-token broker over Unix sockets (`burrow.github`), chrooted per-user `sccache` (`burrow.rustCache`), and on-demand signed-in Chromium via Playwright MCP and noVNC (`burrow.browser`).
 
 **Stage:** in daily use on one host; options may still move. MIT. See the [README](https://github.com/FieldmouseWorks/burrow#readme) and [Canon](https://github.com/FieldmouseWorks/burrow/blob/main/docs/CANON.md).
 
