@@ -1,0 +1,67 @@
+{
+  "conary": "note v1",
+  "change": "524s74d8mebxh3f7c72w9875b1",
+  "repo": {
+    "owner": "TusanHomichi",
+    "name": "TusanHomichi"
+  },
+  "pr": 248,
+  "url": "https://github.com/TusanHomichi/TusanHomichi/pull/248",
+  "summary": "docs: point conary canon link to conary repo",
+  "task": null,
+  "author": {
+    "kind": "person",
+    "login": "TusanHomichi",
+    "id": 41281403,
+    "session": null
+  },
+  "landing": {
+    "revision": "bd03b93e50479aa970c49833e8887fa71387a5cf9e80885f01818e53fa252a0b",
+    "before": "119aa296a7f25291e4e7bdbd020f48b34cb7d86b",
+    "after": "2a926094a21a1e4eb60b67def37b8c61118c044d",
+    "by": {
+      "kind": "merge",
+      "login": "TusanHomichi",
+      "id": 41281403
+    },
+    "at": 1797650972000
+  },
+  "evidence": [
+    {
+      "kind": "ci",
+      "check": "check",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50437354623/job/155625093393"
+    },
+    {
+      "kind": "ci",
+      "check": "house",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50437354604/job/155625093215"
+    },
+    {
+      "kind": "ci",
+      "check": "house/title (#248)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50437354604"
+    },
+    {
+      "kind": "ci",
+      "check": "house/file-size (#248)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50437354604"
+    },
+    {
+      "kind": "ci",
+      "check": "house/branch (#248)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50437354604"
+    },
+    {
+      "kind": "ci",
+      "check": "house/mention (#248)",
+      "result": "pass",
+      "source": "https://github.com/TusanHomichi/TusanHomichi/actions/runs/50437354604"
+    }
+  ]
+}
