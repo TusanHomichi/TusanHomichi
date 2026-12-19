@@ -21,7 +21,7 @@ Code review, approvals, and release freezes assume writing a change is slow and 
 - **Reversible by default:** `cn undo` reverts one PR, every change an agent session landed across repositories, or everything since a point in time—always as a new change.
 - **Anchored & agent-legible:** The op log is anchored at a ref on GitHub so a log that loses history is refused (`cn verify`). `conaryd` serves the ledger read-only over a Unix socket and `conary-mcp` exposes it to agents as MCP tools.
 
-**Stage:** active development. Recording, `cn why`, `cn search`, `cn class`, `cn policy`, `cn undo`, `cn attest`, `conaryd`, `conary-mcp`, and standalone Linux setup work today. MIT. See the [README](https://github.com/FieldmouseWorks/Conary#readme) and [Canon](https://github.com/FieldmouseWorks/burrow/blob/main/docs/CANON.md).
+**Stage:** active development. Recording, `cn why`, `cn search`, `cn class`, `cn policy`, `cn undo`, `cn attest`, `conaryd`, `conary-mcp`, and standalone Linux setup work today. MIT. See the [README](https://github.com/FieldmouseWorks/Conary#readme) and [Canon](https://github.com/FieldmouseWorks/Conary/blob/main/docs/CANON.md).
 
 ### [burrow](https://github.com/FieldmouseWorks/burrow)
 **Reusable NixOS modules for an undoable agent host · Nix / Rust**
