@@ -28,7 +28,7 @@ Code review, approvals, and release freezes assume writing a change is slow and 
 
 Reusable NixOS modules turning a Linux host into the agent's hands while keeping layered recovery and human takeover rails, so coding agents can work without constant permission prompts because mistakes are cheap to undo:
 
-- **Reversibility & health:** ZFS `@pre-*` snapshot delegation and pruning (`burrow.undo`), a dead man's switch (`HOST-switch` / `HOST-confirm`) that reverts unconfirmed system changes, GRUB kernel trial boot (`HOST-boot`), encrypted off-site ZFS-snapshot backups via restic + rclone with daily verification and restore drills, hardware watchdog and `systemd-oomd`, Hetzner out-of-band recovery (`burrow.robot`), and external Healthchecks.io pings.
+- **Reversibility & health:** ZFS `@pre-*` snapshot delegation and pruning (`burrow.undo`), a dead man's switch (`burrow-switch` / `burrow-confirm`) that reverts unconfirmed system changes, GRUB kernel trial boot (`burrow-boot`), encrypted off-site ZFS-snapshot backups via restic + rclone with daily verification and restore drills, hardware watchdog and `systemd-oomd`, Hetzner out-of-band recovery (`burrow.robot`), and external Healthchecks.io pings.
 - **Agent hands with human takeover:** Per-App GitHub installation-token broker over Unix sockets (`burrow.github`), chrooted per-user `sccache` (`burrow.rustCache`), and on-demand signed-in Chromium via Playwright MCP and noVNC (`burrow.browser`).
 
 **Stage:** in daily use on one host; options may still move. MIT. See the [README](https://github.com/FieldmouseWorks/burrow#readme) and [Canon](https://github.com/FieldmouseWorks/burrow/blob/main/docs/CANON.md).
